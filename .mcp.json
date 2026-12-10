@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-talent-agency-lookup"
+        "@mambalabsdev/mcp-talent-agency-lookup@1.2.1"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

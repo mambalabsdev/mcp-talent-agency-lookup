@@ -1,0 +1,47 @@
+{
+  "name": "mamba-talent-agency-lookup",
+  "displayName": "Influencer Talent Agency Lookup",
+  "version": "1.2.1",
+  "description": "Match an influencer to their talent agency, or an agency to its public creator roster.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/talent-agency-lookup",
+  "repository": "https://github.com/mambalabsdev/mcp-talent-agency-lookup",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "influencer-marketing",
+    "talent-agency",
+    "creator-roster",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/talent-agency-lookup",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-talent-agency-lookup/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-talent-agency-lookup": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-talent-agency-lookup@1.2.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
