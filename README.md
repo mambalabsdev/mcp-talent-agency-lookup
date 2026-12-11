@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [Influencer Talent Agency Lookup](https://apify.com/mambalabs/talent-agency-lookup) actor on Apify.
 
+![Influencer Talent Agency Lookup output sample](docs/screenshots/talent-agency-lookup.png)
+
 Creator handles in, the talent agency behind each one out. Or an agency in, its public creator roster out.
 
 ## Install
