@@ -251,7 +251,7 @@ server.registerTool(
   {
     title: "Find the Talent Agency Behind an Influencer",
     description:
-      `Creator to agency. Pass creator handles or profile URLs (TikTok, Instagram, YouTube, Pinterest, Twitch, Threads, or a podcast) and get one row per creator with the talent agency that represents them, its domain, its public contact, and agency_match_method (email_domain_exact, email_domain_parent, public_roster, bio_wording, or no_match with the email domains tried in error_reason). Use list_agency_roster for the other direction. ${COVERAGE} ${PRICING} ${POOL} ${LIMITS}`,
+      `Creator to agency. Pass creator handles or profile URLs (TikTok, Instagram, YouTube, Pinterest, Twitch, Threads, or a podcast) and get one row per creator with the talent agency that represents them, its domain, its public contact, and agency_match_method (email_domain_exact, email_domain_parent, public_roster, bio_wording, or no_match with the email domains tried in error_reason), plus representation_status (agency, manager, self, or unknown) with representation_evidence. Use list_agency_roster for the other direction. ${COVERAGE} ${PRICING} ${POOL} ${LIMITS}`,
     annotations: annotations("Find the Talent Agency Behind an Influencer"),
     inputSchema: {
       handles: fields.handles,
